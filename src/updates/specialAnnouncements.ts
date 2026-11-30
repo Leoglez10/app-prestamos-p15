@@ -13,6 +13,11 @@ const announcements: Readonly<Record<string, SpecialAnnouncement>> = {
     message: "¡Saludos al equipo de cómputo! :) Gracias por todo lo que hacen cada día.",
     signature: "Leo",
   },
+  "0.17.0": {
+    title: "¡Actualización lista!",
+    message: "¡Saludos al equipo de cómputo! :) Que tengan un excelente cierre de año.",
+    signature: "Leo",
+  },
 };
 
 export function getSpecialAnnouncement(change: VersionChange | null): SpecialAnnouncement | null {

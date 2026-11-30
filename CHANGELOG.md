@@ -8,6 +8,14 @@ disparó la CI y publicó su instalador en [Releases](https://github.com/Leoglez
 
 ---
 
+## [0.17.0]
+
+### Añadido
+
+- El reporte de inventario muestra las observaciones de cada equipo en la vista previa y en el PDF. Si un equipo no tiene observaciones, aparece un guion.
+
+---
+
 ## [0.16.2] — 2026-11-04
 
 ### Añadido

@@ -134,7 +134,7 @@ funcionando, salta al siguiente.
 ## Paso 1: conseguir el instalador
 
 Es un archivo que termina en `.exe` o `.msi`, por ejemplo
-`App.Prestamos.P15_0.16.2_x64-setup.exe`. Hay dos formas de conseguirlo:
+`App.Prestamos.P15_0.17.0_x64-setup.exe`. Hay dos formas de conseguirlo:
 
 - **Desde GitHub (lo recomendado).** Entra a
   <https://github.com/Leoglez10/app-prestamos-p15/releases>, busca la versión más
@@ -589,7 +589,9 @@ En el reporte verás observaciones de entrega y devolución, y una insignia
 El PDF incluye todos los resultados filtrados aunque la vista previa en pantalla
 muestre solo las primeras filas. La columna **Ubicación** muestra el lugar asignado
 a cada equipo (por ejemplo, **SITE 2 / Anaquel 1**). Si no tiene ubicación asignada,
-aparece **-**.
+aparece **-**. La columna **Observaciones** muestra la nota de cada equipo
+tanto en la vista previa como en el PDF. Si el equipo no tiene nota, aparece **-**.
+Los equipos se ordenan por ID, de menor a mayor.
 
 ---
 

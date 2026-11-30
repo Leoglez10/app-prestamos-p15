@@ -7,7 +7,7 @@
 ### Control de inventario y préstamos de equipo audiovisual para la Preparatoria 15 (UDG)
 
 [![CI — Build Windows Installer](https://github.com/Leoglez10/app-prestamos-p15/actions/workflows/build-windows.yml/badge.svg)](https://github.com/Leoglez10/app-prestamos-p15/actions/workflows/build-windows.yml)
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-0.16.2-blue)](CHANGELOG.md)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-0.17.0-blue)](CHANGELOG.md)
 [![Plataforma](https://img.shields.io/badge/plataforma-Windows%2010%2F11-blue)]()
 [![Licencia](https://img.shields.io/badge/usos-Educativo-orange)]()
 [![Autor](https://img.shields.io/badge/autor-Leonardo%20Gonzalez-purple)](https://github.com/Leoglez10)
@@ -175,7 +175,7 @@ Y mantiene un historial completo: si el equipo está disponible, prestado, perdi
 
 ### Pasos
 
-1. **Consigue el instalador.** Es un archivo que termina en `.exe` o `.msi` (por ejemplo `App Prestamos P15_0.16.2_x64-setup.exe`). Hay dos formas:
+1. **Consigue el instalador.** Es un archivo que termina en `.exe` o `.msi` (por ejemplo `App Prestamos P15_0.17.0_x64-setup.exe`). Hay dos formas:
    - **A) Desde GitHub (recomendado).** Entra a <https://github.com/Leoglez10/app-prestamos-p15/releases>, busca la versión más reciente, y en la sección **Assets** descarga el archivo `.exe` (_x64-setup.exe_) o `.msi`.
    - **B) Copia manual** (USB, carpeta compartida, etc.) — alguien que ya tenga el instalador te lo pasa.
 2. **Cópialo a la computadora** destino si lo descargaste en otra máquina.
@@ -251,7 +251,7 @@ Los datos del expositor solo se guardan si escribes su nombre; si no, la app avi
 1. En la pantalla de inicio, clic en **"Administrador"**.
 2. Escribe tu **código** y tu **PIN**.
 3. Tienes pestañas:
-   - **Inventario** → dar de alta, editar, ver detalle; menú de fila (⋮): forzar devolución, marcar perdido, eliminar; diseñar/imprimir PDF del inventario (columnas ID y Observaciones del equipo, con orden numérico de menor a mayor tanto en la vista previa como en el PDF; sin observaciones se muestra «-»); panel de importación del Excel de Patrimonio
+   - **Inventario** → dar de alta, editar, ver detalle; menú de fila (⋮): forzar devolución, marcar perdido, eliminar; diseñar/imprimir PDF del inventario (la vista previa y el PDF ordenan los equipos por ID de menor a mayor y muestran la columna **Observaciones**; si no hay nota, aparece «-»); panel de importación del Excel de Patrimonio
      - 🔎 **Tres filtros** arriba de la lista, y se combinan entre sí: *Todas las categorías*, *Todos los estados* y ***Todos los lugares*** (este último se arma solo con las ubicaciones que ya existen en tu inventario). El buscador también entiende el lugar. Si dejaste un filtro puesto se marca en color, y hay un botón para limpiarlos todos de una vez.
      - La ficha de detalle abre con lo que más se busca arriba: **placa, estado y ubicación**, y se completa entera desde esa misma pantalla.
      - 🔫 **Escaneo global**: con la pestaña abierta, apunta la pistola a cualquier etiqueta y se abre la ficha de ese equipo. No necesitas hacer clic en el buscador primero. Si sí tienes un campo enfocado, el código se escribe ahí (el buscador reemplaza el código anterior en vez de concatenarlo).
@@ -772,8 +772,8 @@ npm run tauri build
 
 ```
 src-tauri/target/release/bundle/
-├── msi/App Prestamos P15_0.16.2_x64_en-US.msi
-└── nsi/App Prestamos P15_0.16.2_x64-setup.exe
+├── msi/App Prestamos P15_0.17.0_x64_en-US.msi
+└── nsi/App Prestamos P15_0.17.0_x64-setup.exe
 ```
 
 ### Scripts disponibles
@@ -1052,7 +1052,7 @@ El flujo completo (fork → clonar → rama → cambiar → commit → push → 
 
 ## 🏷 Versionado y publicación
 
-Usamos versionado semántico `MAYOR.MENOR.PARCHE`. La versión actual es **0.16.2**.
+Usamos versionado semántico `MAYOR.MENOR.PARCHE`. La versión actual es **0.17.0**.
 
 - **PARCHE** (0.5.**0** → 0.5.1): bugfixes, sin cambios de comportamiento.
 - **MENOR** (0.**4**.0 → 0.5.0): nuevas funciones, sin romper lo viejo.

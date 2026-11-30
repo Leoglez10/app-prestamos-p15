@@ -15,7 +15,7 @@ const announcements: Readonly<Record<string, SpecialAnnouncement>> = {
   },
   "0.17.0": {
     title: "¡Actualización lista!",
-    message: "¡Saludos al equipo de cómputo! :) Que tengan un excelente cierre de año.",
+    message: "¡Saludos al equipo de cómputo! :) Ya sale la columna de Observaciones en el reporte de inventario. Que tengan un excelente cierre de año.",
     signature: "Leo",
   },
 };
